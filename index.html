@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Daily Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📅 Smart Daily Planner</h1>
+
+    <!-- PILIH HARI -->
+    <select id="daySelect">
+        <option value="">--- Pilih Hari ---</option>
+
+        <option value="senin">Senin</option>
+        <option value="selasa">Selasa</option>
+        <option value="rabu">Rabu</option>
+        <option value="kamis">Kamis</option>
+        <option value="jumat">Jumat</option>
+
+        <option value="sabtu">Sabtu</option>
+        <option value="minggu">Minggu</option>
+
+        <option value="libur">Hari Libur</option>
+    </select>
+    <p id="activityText"></p>
+
+    <!-- PILIH MOOD -->
+    <select id="moodSelect">
+        <option value="😂 Senang">😂 Senang</option>
+        <option value="☹️ Lelah">☹️ Lelah</option>
+        <option value=" 🥵Fokus">🥵 Fokus</option>
+    </select>
+    
+
+    <button onclick="updatePlanner()">
+        Tampilkan Aktivitas
+    </button>
+    <div class ="display-area"></div>
+    <p id="activity-text">
+        Silakan pilih hari terlebih dahulu.
+    </p>
+
+    <p id="temperature"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
